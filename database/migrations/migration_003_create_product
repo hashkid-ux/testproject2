@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS "Product" (
+  "id" TEXT PRIMARY KEY DEFAULT gen_random_uuid(),
+  "name" TEXT NOT NULL,
+  "description" TEXT,
+  "price" TEXT NOT NULL,
+  "stock" TEXT NOT NULL,
+  "imageUrls" TEXT NOT NULL,
+  "arModelUrl" TEXT,
+  "artisanId" TEXT NOT NULL,
+  "createdAt" TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP NOT NULL
+);
